@@ -42,7 +42,3 @@ tbody tr td:last-child {
 .hints:last-child {
     margin-bottom: 0;
 }
-
-body {
-    background-image: url('../img/backg/black.jpg');
-}
