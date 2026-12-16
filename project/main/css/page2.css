@@ -123,3 +123,11 @@ h5:first-of-type {
 .big-container:last-child {
     margin-bottom: 0;
 }
+
+@media (orientation: landscape) {
+    .container .image {
+        position: sticky;
+        top: calc(var(--nav-navbar-height) + 20px);
+        align-self: flex-start;
+    }
+}
