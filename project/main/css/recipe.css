@@ -208,11 +208,11 @@
 }
 
 @media (orientation: portrait) {
-.big-container {
-  margin: 0 4vw 8vh;
-  padding: 1rem 5vw 2rem;
-  border-radius: 40px;
-}
+  .big-container {
+    margin: 0 4vw 8vh;
+    padding: 1rem 5vw 2rem;
+    border-radius: 40px;
+  }
 
   .recipe-card {
     flex-direction: column;
