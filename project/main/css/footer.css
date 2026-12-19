@@ -1,198 +1,144 @@
-/*above folder start*/
-
-.footer-contact {
-  flex: 1;
+footer {
+  scroll-snap-align: start;
+  min-height: calc(100vh - var(--nav-navbar-height));
   display: flex;
   flex-direction: column;
+  padding-top: 2rem;
 }
 
-.footer-contact h1 {
-  margin: 0;
+.footer-contact,
+.footer-form {
+  margin: 0 15vw;
+  padding: 1.5rem 50px;
+  background-color: rgba(0, 0, 0, 0.187);
 }
 
-.footer-contact1 {
-  flex: 2;
-
+.footer-contact {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  border-radius: 50px 50px 0 0;
 }
 
-.footer-contact1 h1 {
-  font-size: 4em;
-}
-
-.footer-contact-comms {
-  flex: 1;
-  display: flex;
+.footer-contact h2 {
+  font-size: 2.5rem;
+  margin: 0 0 0.75rem;
 }
 
 .footer-contact-comms p {
-  margin-right: 10vw;
+  margin: 0;
 }
 
 .footer-contact-comms p span {
   font-weight: bold;
-  font-size: 1.2em;
-}
-
-.footer-contact-comms p span:first-child::before,
-.footer-contact-comms p span:last-child::after {
-  content: "";
-  display: block;
-  height: 20px;
-}
-
-.footer-contact3 {
-  flex: 1;
-}
-
-.footer-contact2 {
-  flex: 1;
-}
-
-/*above folder end*/
-
-.footer-contact {
-  margin: 0 15vw;
-}
-
-.footer-contact {
-  background-color: rgba(0, 0, 0, 0.187);
-  border-radius: 50px 50px 0 0;
-  padding: 0 50px;
 }
 
 .footer-form {
-  flex: 2;
-  margin: 0 15vw;
-  padding: 0 50px;
-  background-color: rgba(0, 0, 0, 0.187);
-}
-
-.form-group {
-  display: flex;
-}
-
-label {
-  display: block;
   flex: 1;
 }
 
-input:not([type="submit"]),
-textarea {
-  display: block;
-  flex: 2;
-}
-
-form div:last-of-type {
-  display: flex;
-  justify-content: center;
-}
-
-input,
-textarea {
-  background-color: white;
-}
-
-input[type="submit"] {
-  margin-top: 0.5em;
-  width: 25vw;
-  height: 65px;
-
-  font-size: 2em;
-  cursor: pointer;
-
-  border-radius: 10px;
-  border: 1px solid black;
-}
-
-input[type="submit"]:hover {
-  background-color: whitesmoke;
-}
-
-textarea {
-  resize: none;
-  overflow: auto;
-}
-
-footer input,
-footer textarea {
-  height: 5vh;
-  padding: 10px;
-  border-radius: 10px;
-  border: none;
-}
-
-footer textarea {
-  height: 10vh;
-}
-
 .form-group {
-  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  margin: 12px 0;
+  gap: 1rem;
 }
 
 .form-group label {
-  margin: 10px 0;
-  font-size: x-large;
+  flex: 1;
+  font-size: 1.1rem;
 }
 
-footer {
-  scroll-snap-align: start;
-  height: calc(100vh - var(--nav-navbar-height));
-  display: flex;
-  flex-direction: column;
+.form-group label span {
+  font-size: 0.8rem;
+  margin-left: 0.4em;
 }
 
-label[for="message"] span {
-  font-size: small;
-  margin-left: 0.5em;
-  font-family: Arial, sans-serif;
+footer input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
+footer textarea {
+  flex: 2;
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+  font-family: inherit;
+  font-size: 1rem;
+  min-height: 2.75rem;
+}
+
+footer textarea {
+  min-height: 6rem;
+  resize: vertical;
+  overflow: auto;
 }
 
 .form-options {
   display: flex;
-  justify-content: space-evenly;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.25rem;
 }
 
 .form-options .options {
-  flex: 3;
   display: flex;
-}
-
-.form-options .submit {
-  flex: 1;
+  flex-wrap: wrap;
+  gap: 1.5rem;
 }
 
 .form-options .option-group {
   display: flex;
-  justify-content: center;
   align-items: center;
-  width: 50%;
+  gap: 0.4rem;
 }
 
 .form-options .option-group label {
-  font-size: small;
-  margin-left: 0.5em;
-  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
 }
 
-.form-options input:not([type="submit"]) {
-  margin: 0px;
-  width: 50%;
+.form-options input[type="checkbox"],
+.form-options input[type="radio"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  cursor: pointer;
+}
+
+footer input[type="submit"] {
+  min-width: 180px;
+  padding: 0.75rem 1.75rem;
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: 600;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+footer input[type="submit"]:hover {
+  background-color: whitesmoke;
 }
 
 @media (orientation: portrait) {
+  .footer-contact,
+  .footer-form {
+    margin: 0 5vw;
+    padding: 1.25rem 20px;
+  }
+
   .form-group {
-    display: block;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
   }
 
-  input:not([type="submit"]),
-  textarea {
-    display: block;
-    margin: 0 auto;
+  .form-options {
+    flex-direction: column;
+    align-items: stretch;
   }
 
-  label {
-    text-align: center;
+  footer input[type="submit"] {
+    width: 100%;
   }
 }

@@ -1,15 +1,6 @@
-img {
-  display: none;
-}
-
-video {
-  display: none;
-}
-
-nav {
-  display: none;
-}
-
+img,
+video,
+nav,
 footer {
   display: none;
 }

@@ -1,47 +1,81 @@
-td,
+.fun-facts,
+.random-table,
+.hints {
+  margin: 30px 15vw;
+  background-color: whitesmoke;
+  padding: 30px;
+  border-radius: 30px;
+}
+
+.fun-facts {
+  margin-top: 0;
+  border-radius: 0 0 30px 30px;
+}
+
+.fun-facts h1 {
+  margin-top: 0;
+}
+
+.fun-facts ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.fun-facts li {
+  margin-bottom: 0.65rem;
+}
+
+.random-table {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.random-table h2 {
+  margin: 0;
+}
+
+.random-table summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+table,
 th,
-tr,
-table {
+td {
   border: 1px solid black;
   border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.45rem 0.9rem;
+}
+
+caption {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
 }
 
 tbody tr td:last-child {
   text-align: center;
 }
 
-.fun-facts {
-  margin: 0 20vw;
-  background-color: whitesmoke;
-  padding: 30px;
-  border-radius: 0 0 30px 30px;
-}
-
-.fun-facts h1:first-child {
-  margin-top: 0px;
-}
-
-.random-table {
-  margin: 0 20vw;
-  background-color: whitesmoke;
-  padding: 30px;
-  border-radius: 30px;
-  display: flex;
-  margin: 30px 20vw;
-}
-
-.random-table details {
-  margin-left: 3vw;
-}
-
 .hints {
-  margin: 0 20vw;
-  background-color: whitesmoke;
-  padding: 30px;
   border-radius: 30px 30px 0 0;
-  margin: 30px 20vw;
+  margin-bottom: 0;
 }
 
-.hints:last-child {
-  margin-bottom: 0;
+.hints h2 {
+  margin-top: 0;
+}
+
+@media (orientation: portrait) {
+  .fun-facts,
+  .random-table,
+  .hints {
+    margin-left: 5vw;
+    margin-right: 5vw;
+  }
 }

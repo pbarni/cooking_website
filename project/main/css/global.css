@@ -1,19 +1,34 @@
 :root {
-  --nav-initial-height: 30px; /* NEEDS CHANGE - scroll snapping */
+  --nav-initial-height: 37.5px;
   --nav-padding-height: 20px;
+  --nav-icon-height: 37.5px;
   --nav-navbar-height: calc(
     var(--nav-initial-height) + 2 * var(--nav-padding-height)
   );
-  --base-font-size: 1em;
+  --base-font-size: 1rem;
+  --font-family: cursive;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 html {
-  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
   scroll-padding-top: var(--nav-navbar-height);
 }
 
-.container {
-  scroll-snap-align: start;
+html:has(.above-the-fold) {
+  scroll-snap-type: y mandatory;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--base-font-size);
+  line-height: 1.6;
 }
 
 ::selection {
