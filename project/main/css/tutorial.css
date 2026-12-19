@@ -7,6 +7,11 @@
     height: auto;
 }
 
+.video-container a {
+    display: inline-block;
+    margin-top: 10px;
+}
+
 .text-container {
     background-color: whitesmoke;
     margin: 0 20vw;

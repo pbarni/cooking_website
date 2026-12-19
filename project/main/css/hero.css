@@ -15,9 +15,11 @@
     margin: 0 5vw;
 }
 
-.above-the-fold-image a img {
+.above-the-fold-image a img,
+.above-the-fold-image a video {
     width: 100%;
     border-radius: 50px;
+    display: block;
 }
 
 .above-the-fold-text {
